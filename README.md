@@ -2,6 +2,8 @@
 
 **[English version (README_EN.md)](./README_EN.md)**
 
+> **Wolisz obejrzeć?** Zobacz 3-minutową instrukcję wideo krok po kroku na YouTube: **[Jak za darmo zablokować strony porno na komputerze (Cold Turkey Blocker)](https://youtu.be/Cezm_SXCe4g)**
+
 Praktyczny, całkowicie bezpłatny system ustawienia szczelnych blokad bez płatnych abonamentów i bez podawania haseł osobom trzecim — wyjęty bezpośrednio z książki **„Nagi z kijem na smoka”** (*Marek Radecki*).
 
 ---
