@@ -13,8 +13,8 @@ Praktyczny, całkowicie bezpłatny system ustawienia szczelnych blokad bez płat
   - *Jak pobrać plik na dysk:* kliknij plik powyżej, a potem kliknij **ikonę pobierania (`Download raw file`) w prawym górnym rogu** (albo kliknij prawym przyciskiem i wybierz *„Zapisz link jako...”* na **[bezpośrednim pliku RAW](https://raw.githubusercontent.com/zkijemnasmoka-rgb/darmowa-blokada-cold-turkey-screenzen/main/starter_blocklist_120.txt)**).
 - **Szybka konfiguracja krok po kroku (za 0 zł)** na komputer oraz smartfon.
 
-> **Chcesz pełną paczkę 411 domen `.TXT` + darmowy 19-stronicowy fragment książki (Wstęp + Rozdział 1)?**
-> Pobierzesz je bezpłatnie za 0 zł tutaj: **[naffy.io/marek-radecki](https://www.naffy.io/marek-radecki)**
+> **Chcesz pełną paczkę 411 domen `.TXT`, instrukcję blokady telefonu (ScreenZen) i 17 zasad?**
+> Pełna wersja jest dostępna po zakupie książki **„Nagi z kijem na smoka”** (**[Virtualo.pl](https://virtualo.pl/ebook/nagi-z-kijem-na-smoka-i699650/)** lub **[naffy.io/marek-radecki](https://www.naffy.io/marek-radecki)** — na Naffy pobierzesz też darmowy 19-stronicowy fragment za 0 zł).
 
 ---
 
@@ -24,7 +24,7 @@ Dlaczego aplikacje z opcją „odczekaj 15 minut” nie działają o 23:00? Poni
 
 **Minimum konfiguracyjne (10 minut):**
 1. Zainstaluj darmową wersję **Cold Turkey Blocker** (`getcoldturkey.com`) oraz wtyczkę do wszystkich przeglądarek na komputerze (Chrome, Edge, Safari, Brave, Firefox).
-2. Utwórz nową listę (np. `Blokada Główna`) i wklej domeny z [`starter_blocklist_120.txt`](./starter_blocklist_120.txt) (lub pełne 411 domen z darmowej paczki na Naffy).
+2. Utwórz nową listę (np. `Blokada Główna`) i wklej domeny z [`starter_blocklist_120.txt`](./starter_blocklist_120.txt) (a pełne 411 domen znajdziesz w paczce po zakupie książki).
 3. W ustawieniach aplikacji włącz ochronę przed odinstalowaniem w trakcie aktywnego bloku oraz zablokuj w ustawieniach dostęp do trybu Incognito / odinstalowywania rozszerzeń.
 4. Na start ustaw twardą blokadę (np. na **7 dni** albo **30 dni**), bez funkcji łatwego anulowania.
 
