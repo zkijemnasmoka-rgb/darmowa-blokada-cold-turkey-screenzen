@@ -9,7 +9,8 @@ Praktyczny, całkowicie bezpłatny system ustawienia szczelnych blokad bez płat
 ---
 
 ## Co tu znajdziesz?
-- **[`starter_blocklist_120.txt`](./starter_blocklist_120.txt)** — darmowa startowa lista **120 głównych domen** gotowa do skopiowania i wklejenia w `Cold Turkey Blocker` (Windows/Mac) lub `ScreenZen` / `NextDNS` (telefon).
+- **[`starter_blocklist_120.txt`](./starter_blocklist_120.txt)** — darmowa startowa lista **120 głównych domen** gotowa do wgrania w `Cold Turkey Blocker` (Windows/Mac) lub `ScreenZen` / `NextDNS` (telefon).
+  - *Jak pobrać plik na dysk:* kliknij plik powyżej, a potem kliknij **ikonę pobierania (`Download raw file`) w prawym górnym rogu** (albo kliknij prawym przyciskiem i wybierz *„Zapisz link jako...”* na **[bezpośrednim pliku RAW](https://raw.githubusercontent.com/zkijemnasmoka-rgb/darmowa-blokada-cold-turkey-screenzen/main/starter_blocklist_120.txt)**).
 - **Szybka konfiguracja krok po kroku (za 0 zł)** na komputer oraz smartfon.
 
 > **Chcesz pełną paczkę 411 domen `.TXT` + darmowy 19-stronicowy fragment książki (Wstęp + Rozdział 1)?**
@@ -43,5 +44,6 @@ Na telefonie największym błędem jest próba blokowania samego „jednego sło
 ## Pełna książka i kompletny arsenał
 Jeśli chcesz przeczytać całą szczerą historię 3 lat wychodzenia z ponad 20-letniego uzależnienia (dlaczego w napięciu „odcina rozum”, dlaczego podglądanie *edging* wyniszcza 30× mocniej, co robić w razie potknięcia oraz pełną instrukcję krok po kroku ze zrzutami ekranu):
 
-- 🇵🇱 **Polskie wydanie (e-book + darmowy fragment + pełne listy `.TXT`):** **[naffy.io/marek-radecki](https://www.naffy.io/marek-radecki)**
+- 🇵🇱 **Polskie wydanie — księgarnia Virtualo (EPUB):** **[virtualo.pl/ebook/nagi-z-kijem-na-smoka-i699650/](https://virtualo.pl/ebook/nagi-z-kijem-na-smoka-i699650/)**
+- 🇵🇱 **Polskie wydanie bezpośrednio (e-book + darmowy fragment):** **[naffy.io/marek-radecki](https://www.naffy.io/marek-radecki)**
 - 🇬🇧 **English Edition on Amazon (Kindle / Kindle Unlimited / Paperback):** **[Naked with a Stick Against the Dragon (Amazon US)](https://www.amazon.com/dp/B0HRHCNGP5)**
